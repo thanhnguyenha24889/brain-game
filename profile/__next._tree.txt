@@ -4,4 +4,4 @@
 :HL["/brain-game/_next/static/chunks/201uc0y01g3fs.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"profile","h":96,"c":"$Q2"}]]
-0:{"b":"9-BqdmqIdnzbF6Ms7G1oz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"snJ4QtlHH0sb5Xz8BTQBk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
